@@ -4,7 +4,7 @@ Prof. Rodriguez
 
 # Gps Proposal 
 
-* **who is it for?**
+* **Who is it for?**
  Anyone from children to adults or an institution from military to police to EMTs.
 * **What is it for?**
 It is for tracking in everyday use such as going on a hiking adventure to emergencies where cell phone access isn't possible.
