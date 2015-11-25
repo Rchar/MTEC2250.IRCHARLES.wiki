@@ -3,3 +3,19 @@
 [This is a link to my code](http://www.google.com)
 
 ![gps shield](https://github.com/Rchar/MTEC2250.IRCHARLES/blob/master/gpsshield.jpg)
+
+
+### 
+
+
+GPS tutorial
+
+Image of component here.
+
+
+
+A gps takes data collected from satellites and uses the data to triangulate the position of the user. At the very least it needs three satellites to display the user’s position. It is also recommended that it is used in open area such as a field or a rooftop.
+you would also need to download the gps library from the adafruit site.
+
+the gps shield takes the coordinates from from its system and sends the data to the arduino. The shield has an sd card slot to save points and the arduino will convert all that information and send it to the lcd screen which will have menu functions such as select a point save a point delete, etc. 
+
