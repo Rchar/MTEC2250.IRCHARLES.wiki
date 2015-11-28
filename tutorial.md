@@ -19,3 +19,5 @@ you would also need to download the gps library from the adafruit site.
 
 the gps shield takes the coordinates from from its system and sends the data to the arduino. The shield has an sd card slot to save points and the arduino will convert all that information and send it to the lcd screen which will have menu functions such as select a point save a point delete, etc. 
 
+some issues ive been having with the sensor is that i cant seem to get it locate itself im assuming too much interference from the buildings but the data is reading like it is supposed to just cant cant a signal.
+
